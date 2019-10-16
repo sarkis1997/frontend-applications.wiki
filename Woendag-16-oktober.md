@@ -7,9 +7,9 @@
 * Moeite met SPARQL, tutorials gekeken en uitleg gezocht na lestijd.
 
 ### SPARQL query's die ik nodig denk te hebben
-* Alle [rubriek] objeceten - RelatedTo - [Termmaster] Slavernij / Martelwerktuigen
+* Alle [rubriek] objecten - RelatedTo - [termmaster] Slavernij / Martelwerktuigen
     * Titels
     * Beschrijvingen
     * Foto's
     * Periode
-* Alle [rubriek] foto's - RelatedTo - [Termmaster] Slavernij
+* Alle [rubriek] foto's - RelatedTo - [termmaster] Slavernij
