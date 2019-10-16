@@ -5,3 +5,10 @@
 * SPARQL introductie/workshop.
 * Svelte verder onderzocht.
 * Moeite met SPARQL, tutorials gekeken en uitleg gezocht na lestijd.
+
+### SPARQL
+* Alle [rubriek] objeceten - RelatedTo - [Termmaster] Slavernij / Martelwerktuigen
+    * Titels
+    * Beschrijvingen
+    * Foto's
+    * Periode
