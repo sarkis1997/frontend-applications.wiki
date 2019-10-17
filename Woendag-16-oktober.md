@@ -5,7 +5,6 @@
 * SPARQL introductie/workshop.
 * Svelte verder onderzocht.
 * Moeite met SPARQL, tutorials gekeken en uitleg gezocht na lestijd.
-* API/Fetching kennis opdoen --> moeite met data ophalen in applicatie.
 
 ### SPARQL query's die ik nodig denk te hebben
 * Alle [rubriek] objecten - RelatedTo - [termmaster] Slavernij / Martelwerktuigen
