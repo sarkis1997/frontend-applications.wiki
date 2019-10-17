@@ -1,6 +1,4 @@
-# Les 1
-
-### Wat heb ik gedaan?
+## What have I done today?
 
 * Recap Node etc.
 * Introductie frameworks
