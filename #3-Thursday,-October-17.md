@@ -1,10 +1,9 @@
-# Les 3
+## WHAT HAVE I DONE TODAY?
+* Finished the query I needed.
+* I have gained API/Fetching knowledge. I've never done it before, so it's pretty hard for me.
+* I tried to fetch the data using my query, but I was encountering a problem. I've figured out that it was related to the lifecycle. In Svelte you need to use 'onMount' (async) or the script might run before component is rendered to the DOM. So for today I have figured out how write a query in SPARQL and to fetch data into my Svelte app.
 
-### Wat heb ik gedaan?
-* Query afgemaakt (onderstaande)
-* API/Fetching kennis opdoen --> moeite met data ophalen in applicatie.
-
-### Query 1:
+### Query:
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 PREFIX dct: <http://purl.org/dc/terms/>
