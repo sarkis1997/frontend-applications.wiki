@@ -1,7 +1,7 @@
 ## What have I done today?
 * Finished the query I needed.
 * I have gained API/Fetching knowledge. I've never done it before, so it's pretty hard for me.
-* I tried to fetch the data using my query, but I was encountering a problem. I've figured out that it was related to the lifecycle. In Svelte you need to use 'onMount' (async) or the script might run before component is rendered to the DOM. So for today I have figured out how write a query in SPARQL and to fetch data into my Svelte app.
+* I tried to fetch the data using my query, but I was encountering a problem. I've figured out that it was related to the lifecycle. In Svelte you need to use 'onMount' (async) or the script might run before component is rendered to the DOM. So for today I have figured out how to write a query in SPARQL and to fetch data into my Svelte app.
 
 ### Query:
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
