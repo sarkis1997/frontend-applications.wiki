@@ -6,4 +6,4 @@ In this wiki I will keep a daily record of:
 * What am I planning to do
 * Some additional information
 
-To give an impression and keep of the process building this application.
+To give an impression and keep track of the process I've been through building this application.
