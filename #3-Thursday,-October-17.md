@@ -4,7 +4,7 @@
 * I tried to fetch the data using my query, but I was encountering a problem. I've figured out that it was related to the lifecycle. In Svelte you need to use 'onMount' (async) or the script might run before component is rendered to the DOM. So for today I have figured out how to write a query in SPARQL and to fetch data into my Svelte app.
 
 ### Query:
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+`PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -21,5 +21,5 @@ SELECT ?cho ?title ?description ?objLabel ?img ?period WHERE {
   ?obj skos:prefLabel ?objLabel .
   ?cho edm:isShownBy ?img .
   ?cho dct:created ?period
-}
+}`
 
