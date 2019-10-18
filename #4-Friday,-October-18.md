@@ -1,6 +1,6 @@
 ## What have I done today?
 
-* I've followed a recap about the whole setup of a project created by Laurens, which explained the relations between:
+* I've followed a recap about the whole setup of a project given by Laurens, which explained the relations between:
     * Git/Github
     * App
     * Database (RDF)
