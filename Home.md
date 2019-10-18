@@ -5,4 +5,5 @@ In this wiki I will keep a daily record of:
 * What issues I had
 * What am I planning to do
 * Some additional information
+
 To give an impression and keep of the process building this application.
