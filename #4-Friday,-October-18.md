@@ -6,6 +6,7 @@
     * Database (RDF)
 * Finished the README.MD as far as possible.
 * In the app, I've been trying to put the fetched JSON data into components to re-use. 
+* Trying to clean up/divide the project setup and code.
 
 Until this point everything went pretty okay. 
 Ofcourse I had some troubles, but I've overcome this problems and got this far.
