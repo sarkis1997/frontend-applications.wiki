@@ -27,3 +27,28 @@ and use it like
 Further I have made a template for the items which I fetch.
 I've succeed to pass the props with it.
 I did this to make the code and structure more clear. 
+
+***
+
+At the moment I am struggling with filtering HTML tags from the fetched descriptions.
+Underneath code does work in the browser, but it doesn't for my fetched data.
+```
+let dataTest = [
+	{ description: {
+			value: "test"
+		} 
+	},
+	{ description: {
+			value: "<P>test2</P>"
+		} 
+	}
+]
+
+let filterHTMLTest = (obj) => {
+    obj.description.value = obj.description.value.replace(/test/g, 'nieuweTEXT');
+}
+
+dataTest.forEach(filterHTMLTest)
+
+console.log(dataTest)
+```
