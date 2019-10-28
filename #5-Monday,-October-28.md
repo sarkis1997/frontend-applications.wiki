@@ -21,3 +21,9 @@ With Bootstrap you do create elements and give it classes, but with Sveltestrap 
 `import { Col, Row } from 'sveltestrap'`
 and use it like
 `<Col></Col>`
+
+***
+
+Further I have made a template for the items which I fetch.
+I've succeed to pass the props with it.
+I did this to make the code and structure more clear. 
