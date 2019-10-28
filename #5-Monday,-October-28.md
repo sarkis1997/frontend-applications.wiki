@@ -1,0 +1,23 @@
+### What have I done today?
+
+Today I've got bootstrap working. 
+I was struggling with configuring it with rollup-config.js, because I tried to implement a scss compiler.
+Normally I don't use/like scss, but I thought that it was necessary to get Bootstrap working. 
+After a different kind of configures and looking at some examples of configured apps, I've improved my knowledge about how Rollup works. 
+I also found out that Bootstrap needs jQuery and that I hadn't imported it in my app.
+So after importing jQuery it still didn't work, it must be something else.
+I was thinking of why do I need Sass... Well it seemed like it wasn't needed.
+I imported the Bootstrap stylesheet with this underneath code in the App.svelte (top-level component).
+
+```<svelte:head>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</svelte:head>
+```
+
+Bootstrap was working. 
+While doing research, I did also found out that Svelte had it's own variant of Bootstrap called Sveltestrap.
+This is just simplified Bootstrap I guess. 
+With Bootstrap you do create elements and give it classes, but with Sveltestrap you can import the elements directly from sveltestrap.
+`import { Col, Row } from 'sveltestrap'`
+and use it like
+`<Col></Col>`
