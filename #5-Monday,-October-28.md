@@ -7,7 +7,7 @@ After a different kind of configures and looking at some examples of configured 
 I also found out that Bootstrap needs jQuery and that I hadn't imported it in my app.
 So after importing jQuery it still didn't work, it must be something else.
 I was thinking of why do I need Sass... Well it seemed like it wasn't needed.
-I imported the Bootstrap stylesheet with this underneath code in the App.svelte (top-level component).
+I imported the Bootstrap stylesheet with the underneath code in the App.svelte (top-level component).
 
 ```<svelte:head>
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
