@@ -11,3 +11,4 @@
     * [Tuesday, Oct 29](https://github.com/sarkis1997/frontend-applications/wiki/Tuesday,-Oct-29)
     * [Wednesday, Oct 30](https://github.com/sarkis1997/frontend-applications/wiki/Wednesday,-Oct-30)
     * [Thursday, Oct 31](https://github.com/sarkis1997/frontend-applications/wiki/Thursday,-Oct-31)
+  * [Svelte](https://github.com/sarkis1997/frontend-applications/wiki/Framework:-Svelte)
