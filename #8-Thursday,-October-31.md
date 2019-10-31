@@ -32,9 +32,10 @@ t loopData = () => {
 
 let checkDescription = (obj) => {
     if (!obj.description) {
-        obj.description = 'geen beschrijving beschikbaar'
+        obj.description = {
+            value: "Excuses, voor dit object is er nog geen beschrijving beschikbaar"
+        }
         console.log('geen description')
-        console.log('build werkt')
     } else {
         console.log('wel description')
         return
