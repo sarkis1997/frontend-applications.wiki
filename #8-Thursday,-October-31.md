@@ -42,3 +42,5 @@ let checkDescription = (obj) => {
 }
 ```
 The loopdata function will check if the objects do have a description property. If they don't it will assign the description as a property. This way I've figured out how to display all the objects even without a description.
+
+Further I have deployed my App with Netlify, which was very easy. The only thing I am still trying to figure out, is how to push new written code to the deployed App. Because for now changes don't affect on the Netlify server.
