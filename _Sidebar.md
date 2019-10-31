@@ -1,12 +1,12 @@
 * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-  * [Week 1]
+  * Week 1
     * [Tuesday, Oct 15](https://github.com/sarkis1997/frontend-applications/wiki/Tuesday,-Oct-15)
     * [Wednesday, Oct 16](https://github.com/sarkis1997/frontend-applications/wiki/Wednesday,-Oct-16)
     * [Thursday, Oct 17](https://github.com/sarkis1997/frontend-applications/wiki/Thursday,-Oct-17)
     * [Friday, Oct 18](https://github.com/sarkis1997/frontend-applications/wiki/Friday,-Oct-18)
-  * [Recess]  
+  * Recess
     * [Week off](https://github.com/sarkis1997/frontend-applications/wiki/Week-off)
-  * [Week 2]
+  * Week 2
     * [Monday, Oct 28](https://github.com/sarkis1997/frontend-applications/wiki/Monday,-Oct-28)
     * [Tuesday, Oct 29](https://github.com/sarkis1997/frontend-applications/wiki/Tuesday,-Oct-29)
     * [Wednesday, Oct 30](https://github.com/sarkis1997/frontend-applications/wiki/Wednesday,-Oct-30)
